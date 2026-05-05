@@ -1,0 +1,5 @@
+
+opencode-global-config-symlink/node_modules
+opencode-global-config-symlink/package.json
+opencode-global-config-symlink/package-lock.json
+opencode-global-config-symlink/bun.lock
